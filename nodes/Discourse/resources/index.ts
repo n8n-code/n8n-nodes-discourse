@@ -1,0 +1,15 @@
+export { backupsDescription } from './backups';
+export { badgesDescription } from './badges';
+export { groupsDescription } from './groups';
+export { usersDescription } from './users';
+export { adminDescription } from './admin';
+export { categoriesDescription } from './categories';
+export { invitesDescription } from './invites';
+export { topicsDescription } from './topics';
+export { notificationsDescription } from './notifications';
+export { postsDescription } from './posts';
+export { privateMessagesDescription } from './private-messages';
+export { searchDescription } from './search';
+export { siteDescription } from './site';
+export { tagsDescription } from './tags';
+export { uploadsDescription } from './uploads';
